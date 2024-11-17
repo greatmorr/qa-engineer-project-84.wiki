@@ -1,16 +1,10 @@
----
-
- name: Ilona Maskova # Ваше имя
- job: QA Engineer
- level: junior
- email: ilona@hexlet.io
- description: |
-  Этот текст — описание в свободной форме. Здесь можно рассказать пару интересных фактов про себя.
-
-  Текст можно написать в несколько абзацев
-skills: # Список навыков в виде списка, можете написать сюда что-то свое
-  - Функциональное тестирование
-  - Написание багрепортов
-  - Linux
-  - Слепая печать
-  - Английский язык C1
+name: Darya Lavrik
+job: QA Engineer
+level: junior
+email: darya.lavrik@gmail.com
+description: |
+ i work hard, so my three cats could live a better life  
+skills: 
+ - English B2
+ - former biologist
+ - love to read books
